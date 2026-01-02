@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Devana Alfiyan Shaleh</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="main-header">
+    <h1>Welcome to Portofolio</h1>
+    <nav>
+        <ul>
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#tentang">Tentang</a></li>
+            <li><a href="#keahlian">Keahlian</a></li>
+            <li><a href="#portofolio">Portofolio</a></li>
+            <li><a href="#media">Media</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <!-- BERANDA -->
+    <section id="beranda" class="content-section home-section">
+        <h2>Devana Alfiyan Shaleh</h2>
+        <p>
+            Perkenalkan, saya Devana Alfiyan Shaleh, lahir di Jakarta pada 17 September 2004.
+            Saya mahasiswa aktif Universitas Pamulang (UNPAM), jurusan Teknik Informatika,
+            dengan minat pada pengembangan perangkat lunak dan teknologi digital.
+        </p>
+        <a href="#kontak" class="cta-button">Hubungi Saya</a>
+    </section>
+
+    <!-- TENTANG -->
+    <section id="tentang" class="content-section">
+        <h2>Tentang Saya</h2>
+        <img src="dev.jpeg" alt="Foto Profil" class="profile-photo">
+        <p>
+            Saya adalah mahasiswa Teknik Informatika yang memiliki ketertarikan pada
+            pengembangan perangkat lunak, analisis data, dan teknologi terbaru.
+            Saya senang mempelajari cara kerja sistem komputer dan membangun solusi digital
+            yang bermanfaat.
+        </p>
+    </section>
+
+    <!-- KEAHLIAN -->
+<section id="keahlian" class="content-section">
+    <h2>Keahlian</h2>
+
+    <table class="skill-table">
+        <thead>
+            <tr>
+                <th>Keahlian</th>
+                <th>Kategori</th>
+                <th>Level</th>
+                <th>Progress</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>HTML & CSS</td>
+                <td>Frontend</td>
+                <td>Basic</td>
+                <td>
+                    <div class="progress-bar">
+                        <div class="progress html-css">50%</div>
+                    </div>
+                </td>
+            </tr>
+            <tr>
+                <td>JavaScript</td>
+                <td>Frontend</td>
+                <td>Intermediate</td>
+                <td>
+                    <div class="progress-bar">
+                        <div class="progress javascript">65%</div>
+                    </div>
+                </td>
+            </tr>
+            <tr>
+                <td>Desain Grafis</td>
+                <td>Kreatif</td>
+                <td>Intermediate</td>
+                <td>
+                    <div class="progress-bar">
+                        <div class="progress desain">70%</div>
+                    </div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+
+    <!-- PORTOFOLIO -->
+<section id="portofolio" class="content-section">
+    <h2>Portofolio</h2>
+    <div class="gallery-container">
+        <div class="gallery-item">
+            <img src="foto1.jpeg" alt="Proyek 1">
+        </div>
+        <div class="gallery-item">
+            <img src="foto2.jpeg" alt="Proyek 2">
+        </div>
+        <div class="gallery-item">
+            <img src="ak.jpeg" alt="Proyek 3">
+        </div>
+    </div>
+</section>
+
+
+    <!-- MEDIA -->
+    <section id="media" class="content-section">
+        <h2>Media</h2>
+
+        <h3>Video Perkenalan</h3>
+        <video width="320" height="240" controls>
+            <source src="deva.mp4" type="video/mp4">
+            Browser Anda tidak mendukung video.
+        </video>
+
+        <h3>Audio</h3>
+        <audio controls loop>
+            <source src="background_music.mp3" type="audio/mpeg">
+            Browser Anda tidak mendukung audio.
+        </audio>
+    </section>
+
+    <!-- KONTAK -->
+    <section id="kontak" class="content-section contact-section">
+        <h2>Hubungi Saya</h2>
+        <p><b>Email :</b> devanalfiyan6@gmail.com</p>
+        <p><b>No. Telepon :</b> 0896-6906-3052</p>
+        <p><b>Alamat :</b> Jl. Akasia, Tanggerang Selatan</p>
+        <p><b>Instagram :</b>
+    <a href="https://www.instagram.com/devana.a.s" target="_blank" class="ig-link">
+        @devana.a.s
+    </a>
+</p>
+
+        <form id="contactForm">
+            <label for="nama">Nama</label>
+            <input type="text" id="nama" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" required>
+
+            <label for="pesan">Pesan</label>
+            <textarea id="pesan" rows="4" required></textarea>
+
+            <button type="submit" class="submit-button">Kirim Pesan</button>
+        </form>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2025 Devana Alfiyan Shaleh. @devana.a.s</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

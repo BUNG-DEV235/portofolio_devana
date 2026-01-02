@@ -1,0 +1,106 @@
+/* Reset/Basic Styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #16c2c2;
+}
+
+/* [cite: 13] Layout/DIV Styling */
+.main-header {
+    background-color: #e2e7e1ee;
+    color: rgb(11, 11, 12);
+    padding: 1em;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 10px;
+}
+
+/* [cite: 9] Hyperlink Styling */
+nav ul li a {
+    color: rgb(2, 2, 2);
+    text-decoration: none;
+}
+
+main {
+    padding: 20px;
+}
+
+.content-section {
+    background-color: rgb(239, 232, 232);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.profile-photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* [cite: 10] Table Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+
+/* [cite: 11] Form Styling */
+#contactForm input[type="text"], 
+#contactForm input[type="email"], 
+#contactForm textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    box-sizing: border-box;
+}
+
+/* PORTOFOLIO */
+#portofolio {
+    text-align: center;
+}
+
+.gallery-container {
+    display: flex;
+    justify-content: center;   /* rata tengah horizontal */
+    gap: 20px;                 /* jarak antar gambar */
+    flex-wrap: wrap;           /* supaya responsif */
+    margin-top: 20px;
+}
+
+.gallery-item {
+    width: 250px;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    object-fit: cover;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease;
+}
+
+.gallery-item img:hover {
+    transform: scale(1.05);
+}
